@@ -1,0 +1,10 @@
+{
+    "name": "funccaptcha-bio-generator",
+    "version": "1.0.0",
+    "description": "Arkose FunCaptcha MACT bio generator for Roblox arrow challenges",
+    "main": "server.js",
+    "dependencies": {
+      "express": "^4.21.0",
+      "ws": "^8.18.0"
+    }
+  }
